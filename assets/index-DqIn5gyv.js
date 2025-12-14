@@ -48,21 +48,21 @@ or creating seamless user experiences, I'm always up for a challenge!
 ║                      TECHNICAL SKILLS                      ║
 ╚════════════════════════════════════════════════════════════╝
 
-<span class="text-terminal-yellow">💻 Programming Languages</span>
+<span class="text-terminal-yellow">Programming Languages</span>
 ${Gl.skills.languages.map(T=>`  <span class="text-terminal-green">▸</span> ${T}`).join(`
 `)}
 
-<span class="text-terminal-yellow">🚀 Frameworks & Technologies</span>
+<span class="text-terminal-yellow">Frameworks & Technologies</span>
 ${Gl.skills.frameworks.map(T=>`  <span class="text-terminal-green">▸</span> ${T}`).join(`
 `)}
 
-<span class="text-terminal-yellow">🎓 Areas of Interest</span>
+<span class="text-terminal-yellow">Areas of Interest</span>
 ${Gl.skills.interests.map(T=>`  <span class="text-terminal-green">▸</span> ${T}`).join(`
 `)}
 
 <span class="text-terminal-blue">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</span>
 
-<span class="text-terminal-greenDim">Always learning, always growing! 🌱</span>
+<span class="text-terminal-greenDim">Always learning, always growing!</span>
 `,oh=()=>`
 ╔════════════════════════════════════════════════════════════╗
 ║                        MY PROJECTS                         ║
